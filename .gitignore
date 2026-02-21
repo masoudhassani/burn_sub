@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables
+.env
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# Project specific
+downloads/
+*.mp4
+*.srt
+*.mkv
+*.webm
+
+# Editor
+.vscode/
+.idea/
+
+cookies.txt
