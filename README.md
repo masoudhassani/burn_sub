@@ -1,6 +1,6 @@
-# Vidzio: Video Translator App
+# Burn Sub: Video Translator App
 
-Vidzio is a Python application that downloads YouTube videos, translates their English subtitles to a target language (default: Persian), and burns the translated subtitles into the video.
+Burn Sub is a Python application that downloads YouTube videos, translates their English subtitles to a target language (default: Persian), and burns the translated subtitles into the video.
 
 ## Features
 
@@ -12,7 +12,7 @@ Vidzio is a Python application that downloads YouTube videos, translates their E
 
 ### System-wide installations
 
-You must install these on your system before running Vidzio.
+You must install these on your system before running Burn Sub.
 
 1. **Python 3.11+**
    - Ubuntu/Debian: `sudo apt install python3.11` (or use pyenv/uv)
@@ -49,8 +49,8 @@ If you do not provide `cookies.txt`, downloads may fail for many videos.
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/vidzio.git
-   cd vidzio
+   git clone https://github.com/yourusername/burn_sub.git
+   cd burn_sub
    ```
 
 2. Install Python dependencies with `uv` (recommended) or `pip`:

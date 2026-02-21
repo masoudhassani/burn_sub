@@ -1,7 +1,7 @@
 [project]
-name = "vidzio"
+name = "burn_sub"
 version = "0.1.0"
-description = "Add your description here"
+description = "Download YouTube videos, translate subtitles, and burn them into the video."
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [

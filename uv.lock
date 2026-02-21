@@ -768,7 +768,7 @@ wheels = [
 ]
 
 [[package]]
-name = "vidzio"
+name = "burn_sub"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [
